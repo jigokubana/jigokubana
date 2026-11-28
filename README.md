@@ -24,7 +24,7 @@ CS student focused on software engineering, algorithms, and system fundamentals.
 </a>
 
 #### Contact
-- **Telegram:** [@YaBogImneTakPox](https://t.me/YaBogImneTakPox)
+- **Telegram:** [@Jigoku87](https://t.me/Jigoku87)
 - **Email:** [soooosinister@gmail.com](mailto:soooosinister@gmail.com)
 
 ---
