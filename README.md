@@ -13,14 +13,15 @@ CS student focused on software engineering, algorithms, and system fundamentals.
 
 <br clear="right" />
 
-#### Languages
+#### Languages & Tools
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=py" alt="Python" />
 </a>
-
-#### Tools
+<a href="https://github.com/jigokubana/sleep_deprivation">
+  <img src="https://skillicons.dev/icons?i=sqlite" alt="SQLite" />
+</a>
 <a href="https://skillicons.dev">
-<img src="https://skillicons.dev/icons?i=git,vscode,visualstudio" alt="Git, VS Code, Visual Studio" />
+  <img src="https://skillicons.dev/icons?i=git,vscode" alt="Git, VS Code" />
 </a>
 
 #### Contact
