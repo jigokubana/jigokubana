@@ -23,6 +23,9 @@ CS student focused on software engineering, algorithms, and system fundamentals.
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=git,vscode" alt="Git, VS Code" />
 </a>
+<a href="https://openai.com/codex/">
+  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.102.0/icons/codex-color.svg" width="48" height="48" alt="Codex" />
+</a>
 
 #### Contact
 - **Telegram:** [@Jigoku87](https://t.me/Jigoku87)
