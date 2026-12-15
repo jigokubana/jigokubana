@@ -10,6 +10,7 @@ CS student focused on software engineering, algorithms, and system fundamentals.
 
 - **Focus:** Python, Data Structures & Algorithms, Linux CLI
 - **Direction:** Machine Learning & Network Engineering
+- **Interests:** Disassembling and reworking TikTok edits.
 
 <br clear="right" />
 
