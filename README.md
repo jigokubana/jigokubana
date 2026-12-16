@@ -1,8 +1,8 @@
+# jigokubana
+
 <a href="https://github.com/jigokubana/sleep_deprivation">
   <img align="right" width="220" src="./fish_60fps.webp" alt="Sleep Deprivation" />
 </a>
-
-# jigokubana
 
 I build tools in Python and learn SQL on real data from my own projects.
 
