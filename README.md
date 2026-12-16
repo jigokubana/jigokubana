@@ -12,7 +12,7 @@ I’m a software development student working toward ML engineering. My current w
 
 ## Power of a God
 
-Power of a God is a toolkit in active development for AI-assisted video editing with Codex. I break down reference edits to understand their timing, framing, and transitions. I define what should change, review each new version, and test whether the same workflow can reproduce an approved export. The toolkit includes export scripts and checks for reproducibility.
+A video editing toolkit for Codex in active development. I break down reference edits, plan changes to timing and framing, and review each render against the intended result.
 
 ## Tools
 
